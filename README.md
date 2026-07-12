@@ -2,7 +2,7 @@
 <h3 align="center">AI Engineer | LLMs | RAG | Agentic AI | MLOps | Production AI Systems | Generative AI | </h3>
 <img align="right" alt="Coding" width="350"
 src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDlzdzYxYm5qMHo5ZmJuZW9lbG8xNm43MG1idWp3bzVvZHdxc3c4bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KX5nwoDX97AtPvKBF6/giphy.gif">
-## 🚀 About Me
+<h4> 🚀 About Me </h4>
 
 - 🎓 Final Year B.Tech CSE (AI/ML) Student at Lingaya's Vidyapeeth
 - 🤖 Passionate about Artificial Intelligence, Generative AI and MLOps
