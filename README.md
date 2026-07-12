@@ -1,6 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abhishek Sharma</h1>
-<h3 align="center">AI/ML Engineer | MLOps | Generative AI | LLMs | RAG</h3>
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<h3 align="center">AI Engineer | LLMs | RAG | Agentic AI | MLOps | Production AI Systems | Generative AI | </h3>
+<img align="right" alt="Coding" width="350"
+src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 ## 🚀 About Me
 
 - 🎓 Final Year B.Tech CSE (AI/ML) Student at Lingaya's Vidyapeeth
