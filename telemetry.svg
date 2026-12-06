@@ -1,0 +1,50 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="495" height="195" rx="8" fill="#0D1117" stroke="#1E293B" stroke-width="1" />
+  <rect x="0" y="0" width="495" height="3" rx="1.5" fill="url(#topGrad)" />
+  <defs>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="495" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+
+  <text x="24" y="34" fill="#38BDF8" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">
+    Engineering Snapshot
+  </text>
+
+  <!-- Language Distribution Bar -->
+  <text x="24" y="64" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">
+    PUBLIC REPOSITORY STACK
+  </text>
+  <rect x="24" y="74" width="447" height="10" rx="5" fill="#1E293B" />
+  <rect x="24" y="74" width="223" height="10" rx="5" fill="#3178C6" />
+  <rect x="247" y="74" width="90" height="10" fill="#F37626" />
+  <rect x="337" y="74" width="45" height="10" fill="#3776AB" />
+  <rect x="382" y="74" width="45" height="10" fill="#F7DF1E" />
+  <rect x="427" y="74" width="44" height="10" rx="5" fill="#E34F26" />
+
+  <!-- Legend -->
+  <circle cx="30" cy="102" r="4" fill="#3178C6" />
+  <text x="40" y="106" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11">TypeScript (50%)</text>
+
+  <circle cx="155" cy="102" r="4" fill="#F37626" />
+  <text x="165" y="106" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11">Jupyter (20%)</text>
+
+  <circle cx="265" cy="102" r="4" fill="#3776AB" />
+  <text x="275" y="106" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11">Python (10%)</text>
+
+  <circle cx="368" cy="102" r="4" fill="#F7DF1E" />
+  <text x="378" y="106" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11">JS / HTML (20%)</text>
+
+  <!-- Key Metrics Row -->
+  <line x1="24" y1="126" x2="471" y2="126" stroke="#1E293B" stroke-width="1" />
+
+  <text x="24" y="152" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">11</text>
+  <text x="24" y="170" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">Public Repos</text>
+
+  <text x="150" y="152" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">5</text>
+  <text x="150" y="170" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">AI / ML Systems</text>
+
+  <text x="285" y="152" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">RAG &amp; Agents</text>
+  <text x="285" y="170" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">Primary Focus</text>
+</svg>
