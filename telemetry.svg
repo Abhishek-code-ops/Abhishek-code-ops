@@ -20,8 +20,7 @@
   <rect x="24" y="74" width="223" height="10" rx="5" fill="#3178C6" />
   <rect x="247" y="74" width="90" height="10" fill="#F37626" />
   <rect x="337" y="74" width="45" height="10" fill="#3776AB" />
-  <rect x="382" y="74" width="45" height="10" fill="#F7DF1E" />
-  <rect x="427" y="74" width="44" height="10" rx="5" fill="#E34F26" />
+  <rect x="382" y="74" width="89" height="10" rx="5" fill="#F7DF1E" />
 
   <!-- Legend -->
   <circle cx="30" cy="102" r="4" fill="#3178C6" />

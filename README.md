@@ -31,7 +31,7 @@ Final-year **B.Tech CSE (AI/ML)** student at **Lingaya's Vidyapeeth** focused on
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Abhishek-code-ops/job-agent">job-agent</a></strong><br/>
       <sub>Local-First AI Job Application Assistant</sub><br/><br/>
-      FastAPI + SQLAlchemy + Playwright + local Ollama pipeline with <code>fact_bank</code>-verified CV tailoring, a 56-portal registry, and Chrome CDP assisted form filling.<br/><br/>
+      FastAPI + SQLAlchemy + Playwright + local Ollama pipeline with fact-bank-verified CV tailoring, a 56-portal registry, and Chrome CDP assisted form filling.<br/><br/>
       <code>Python</code> <code>FastAPI</code> <code>Ollama</code> <code>Playwright</code> <code>SQLite</code>
     </td>
     <td width="50%" valign="top">
@@ -77,5 +77,5 @@ More public projects: **[Quiz-Maker-AI](https://github.com/Abhishek-code-ops/Qui
 
 <div align="center">
   <img src="./telemetry.svg" alt="Engineering Snapshot" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=Abhishek-code-ops&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=Abhishek-code-ops&theme=tokyonight&border=1E293B&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" width="48%" />
 </div>
