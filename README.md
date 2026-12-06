@@ -102,8 +102,8 @@ contact:
         </a>
       </td>
       <td width="50%">
-        <a href="https://github.com/Abhishek-code-ops/Resume-Match-AI-">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=Resume-Match-AI-&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="Resume-Match-AI-" width="100%" />
+        <a href="https://github.com/Abhishek-code-ops/Resume-Match-AI">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=Resume-Match-AI&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="Resume-Match-AI" width="100%" />
         </a>
       </td>
     </tr>
