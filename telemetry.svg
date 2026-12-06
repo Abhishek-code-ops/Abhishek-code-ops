@@ -14,11 +14,11 @@
     PORTFOLIO SNAPSHOT
   </text>
 
-  <text x="28" y="76" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700">5</text>
-  <text x="28" y="98" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="12">Production AI / ML Systems</text>
+  <text x="28" y="76" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700">11</text>
+  <text x="28" y="98" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="12">Public Projects</text>
 
-  <text x="210" y="76" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700">100%</text>
-  <text x="210" y="98" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="12">AI, LLM &amp; Full-Stack Focus</text>
+  <text x="175" y="76" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700">AI / Full-Stack</text>
+  <text x="175" y="98" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="12">LLMs, RAG, FastAPI &amp; Next.js</text>
 
   <!-- Divider -->
   <line x1="415" y1="24" x2="415" y2="116" stroke="#1E293B" stroke-width="1" />
@@ -29,21 +29,25 @@
   </text>
 
   <rect x="442" y="52" width="430" height="12" rx="6" fill="#1E293B" />
-  <rect x="442" y="52" width="258" height="12" rx="6" fill="#3178C6" />
-  <rect x="700" y="52" width="86" height="12" fill="#3776AB" />
-  <rect x="786" y="52" width="86" height="12" rx="6" fill="#F37626" />
+  <rect x="442" y="52" width="194" height="12" rx="6" fill="#3178C6" />
+  <rect x="636" y="52" width="78" height="12" fill="#F37626" />
+  <rect x="714" y="52" width="78" height="12" fill="#F7DF1E" />
+  <rect x="792" y="52" width="80" height="12" rx="6" fill="#3776AB" />
 
   <!-- Legend -->
   <circle cx="448" cy="88" r="5" fill="#3178C6" />
-  <text x="460" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">TypeScript / Next.js (60%)</text>
+  <text x="460" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">TypeScript (45%)</text>
 
-  <circle cx="640" cy="88" r="5" fill="#3776AB" />
-  <text x="652" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">Python (20%)</text>
+  <circle cx="578" cy="88" r="5" fill="#F37626" />
+  <text x="590" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">Jupyter / ML (18%)</text>
 
-  <circle cx="755" cy="88" r="5" fill="#F37626" />
-  <text x="767" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">Jupyter / ML (20%)</text>
+  <circle cx="718" cy="88" r="5" fill="#F7DF1E" />
+  <text x="730" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">JS (18%)</text>
+
+  <circle cx="798" cy="88" r="5" fill="#3776AB" />
+  <text x="810" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="12">Py/Web</text>
 
   <text x="442" y="116" fill="#64748B" font-family="Consolas, monospace" font-size="11">
-    Primary Focus: Fact-Grounded LLMs • RAG • FastAPI • Playwright • Genkit
+    Primary Focus: Fact-Grounded LLMs • RAG • FastAPI • WebSockets • Genkit
   </text>
 </svg>

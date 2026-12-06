@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<p><a href="https://linkedin.com/in/abhishek-sharma-ai-ml"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a> <a href="mailto:asharma.workid@gmail.com"><img src="https://img.shields.io/badge/asharma.workid%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" /></a></p>
+<p><a href="https://www.linkedin.com/in/abhishek-sharma-ai-ml"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a> <a href="mailto:asharma.workid@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" /></a></p>
 
 </div>
 
@@ -33,27 +33,29 @@ I focus on production-minded AI engineering—systems with strict verification g
       <code>Python</code> <code>FastAPI</code> <code>Ollama</code> <code>Playwright</code> <code>SQLite</code>
     </td>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/Abhishek-code-ops/StudyCast">StudyCast</a></strong><br/>
+      <sub>Zero-Cost Single-Tab Remote Studying</sub><br/><br/>
+      3-channel WebSocket + AudioWorklet + Chrome CDP relay that streams a single logged-in Chrome tab with zero TURN server or third-party account.<br/><br/>
+      <code>JavaScript</code> <code>Node.js</code> <code>WebSockets</code> <code>AudioWorklet</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong><a href="https://github.com/Abhishek-code-ops/Edu-verge">Edu-verge</a></strong><br/>
       <sub>AI Academic &amp; Career Management Platform</sub><br/><br/>
       Next.js + Firebase platform powered by Google Genkit AI flows for document text extraction, resume analysis, and personalized study planning.<br/><br/>
       <code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Firebase</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Abhishek-code-ops/Resume-Match-AI">Resume-Match-AI</a></strong><br/>
       <sub>Client-Side PDF + Gemini Job Matcher</sub><br/><br/>
       Zero-backend-upload resume analyzer that parses PDFs in-browser via <code>pdf.js</code> and scores job description alignment with <code>@google/genai</code>.<br/><br/>
       <code>TypeScript</code> <code>Vite</code> <code>PDF.js</code> <code>Gemini API</code>
     </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Abhishek-code-ops/AI-supported-Resume-Screening-and-Ranking-System">AI Resume Screening &amp; Ranking</a></strong><br/>
-      <sub>NLP Candidate Screening Pipeline</sub><br/><br/>
-      End-to-end Python, Scikit-Learn, PyPDF2, and Streamlit pipeline for multi-format resume text extraction, preprocessing, and candidate ranking.<br/><br/>
-      <code>Python</code> <code>Scikit-Learn</code> <code>Streamlit</code> <code>PyPDF2</code>
-    </td>
   </tr>
 </table>
+
+**More Public Projects:** [Quiz-Maker-AI](https://github.com/Abhishek-code-ops/Quiz-Maker-AI) · [Resume-Make-AI](https://github.com/Abhishek-code-ops/Resume-Make-AI) · [AI-supported-Resume-Screening-and-Ranking-System](https://github.com/Abhishek-code-ops/AI-supported-Resume-Screening-and-Ranking-System) · [AI-Powered-Resume-Screening-System](https://github.com/Abhishek-code-ops/AI-Powered-Resume-Screening-System) · [IMDb-Clone-App](https://github.com/Abhishek-code-ops/IMDb-Clone-App) · [Movie-Booking-System](https://github.com/Abhishek-code-ops/Movie-Booking-System) · [Solana-Campus-Connect-S2](https://github.com/Abhishek-code-ops/Solana-Campus-Connect-S2)
 
 ---
 
