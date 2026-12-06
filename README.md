@@ -1,31 +1,146 @@
-<h1 align="center">Hi 👋, I'm Abhishek Sharma</h1>
-<h3 align="center">AI Engineer | LLMs | RAG | Agentic AI | MLOps | Production AI Systems | Generative AI | </h3>
-<img align="right" alt="Coding" width="350"
-src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDlzdzYxYm5qMHo5ZmJuZW9lbG8xNm43MG1idWp3bzVvZHdxc3c4bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KX5nwoDX97AtPvKBF6/giphy.gif">
-<h4> 🚀 About Me </h4>
+<div align="center">
 
-- 🎓 Final Year B.Tech CSE (AI/ML) Student at Lingaya's Vidyapeeth
-- 🤖 Passionate about Artificial Intelligence, Generative AI and MLOps
-- 🔬 Working on LLM Applications, RAG Systems and Production AI Pipelines
-- 🌱 Currently learning Agentic AI and Multi-Agent Systems
-- 💬 Ask me about Python, Machine Learning, FastAPI, Docker and MLOps
-- 📫 Reach me at: asharma.workid@gmail.com
+<!-- Cyber Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:6d28d9&height=210&section=header&text=Abhishek%20Sharma&fontSize=50&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%E2%80%A2%20LLM%20%26%20Agentic%20Systems%20Architect&descAlignY=62&descSize=18&descColor=c4b5fd" width="100%" alt="Abhishek Sharma Cyber Banner" />
 
+<!-- Animated Typing Roles -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&lines=Building+Production+RAG+%26+Multi-Agent+Pipelines;LLM+Fine-Tuning+%E2%80%A2+MLOps+%E2%80%A2+FastAPI+%E2%80%A2+Cloud+AI;Final+Year+B.Tech+CSE+(AI%2FML)+%40+Lingaya's+Vidyapeeth" alt="Typing SVG" />
+</a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-sharma-ai-ml) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:asharma.workid@gmail.com) 
+<br/><br/>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat-square&logo=numpy&logoColor=blue) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=flat-square&logo=openapiinitiative&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=flat-square&logo=nVIDIA&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_SageMaker-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abhishek-code-ops&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Abhishek-code-ops&theme=catppuccin_mocha&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abhishek-code-ops&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<!-- Social & Telemetry Badges -->
+<p>
+  <a href="https://linkedin.com/in/abhishek-sharma-ai-ml">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:asharma.workid@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Abhishek-code-ops?label=Followers&style=for-the-badge&color=0F172A&labelColor=1E293B&logo=github&logoColor=38BDF8" alt="GitHub Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Abhishek-code-ops&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abhishek-code-ops&theme=catppuccin_mocha&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhishek-code-ops&limit=5&theme=catppuccin_mocha&combine_all_yearly_contributions=true)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `>_` System Architecture // About Me
+
+```yaml
+engineer:
+  name: "Abhishek Sharma"
+  education: "B.Tech CSE (AI/ML) — Final Year @ Lingaya's Vidyapeeth"
+  role: "AI/ML Engineer & LLM / Agentic Systems Architect"
+  location: "India"
+
+core_focus:
+  - "Large Language Models (LLMs) & Retrieval-Augmented Generation (RAG)"
+  - "Agentic AI & Multi-Agent Orchestration Pipelines"
+  - "Production AI Backends with FastAPI, Docker & MLOps"
+
+contact:
+  email: "asharma.workid@gmail.com"
+  linkedin: "linkedin.com/in/abhishek-sharma-ai-ml"
+```
+
+---
+
+## `</>` Tech Stack Matrix
+
+<div align="center">
+
+#### AI / LLMs & Agents
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Keras](https://img.shields.io/badge/Keras-0F172A?style=for-the-badge&logo=keras&logoColor=D00000)
+![HuggingFace](https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![LangChain](https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8)
+![OpenAI](https://img.shields.io/badge/OpenAI-0F172A?style=for-the-badge&logo=openai&logoColor=10A37F)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0F172A?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
+
+#### Backend & Databases
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688)
+![JWT](https://img.shields.io/badge/JWT-0F172A?style=for-the-badge&logo=jsonwebtokens&logoColor=D63AFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+
+#### MLOps, Cloud & DevOps
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![AWS SageMaker](https://img.shields.io/badge/AWS_SageMaker-0F172A?style=for-the-badge&logo=amazonwebservices&logoColor=38BDF8)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![MLflow](https://img.shields.io/badge/MLflow-0F172A?style=for-the-badge&logo=mlflow&logoColor=0194E2)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-0F172A?style=for-the-badge&logo=nvidia&logoColor=76B900)
+![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+
+#### Data & Scientific Stack
+![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=013243)
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=A855F7)
+![SciPy](https://img.shields.io/badge/SciPy-0F172A?style=for-the-badge&logo=scipy&logoColor=8CAAE6)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=for-the-badge&logo=plotly&logoColor=38BDF8)
+
+</div>
+
+---
+
+## Featured Projects
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%">
+        <a href="https://github.com/Abhishek-code-ops/job-agent">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=job-agent&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="job-agent" width="100%" />
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://github.com/Abhishek-code-ops/StudyCast">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=StudyCast&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="StudyCast" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <a href="https://github.com/Abhishek-code-ops/Edu-verge">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=Edu-verge&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="Edu-verge" width="100%" />
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://github.com/Abhishek-code-ops/AI-supported-Resume-Screening-and-Ranking-System">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek-code-ops&repo=AI-supported-Resume-Screening-and-Ranking-System&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="AI Resume Screening & Ranking" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhishek-code-ops&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7&text_color=E2E8F0&include_all_commits=true&count_private=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-code-ops&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&include_all_commits=true&count_private=true" height="175" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Abhishek-code-ops&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishek-code-ops&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=A855F7&point=38BDF8&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:1f2937,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
