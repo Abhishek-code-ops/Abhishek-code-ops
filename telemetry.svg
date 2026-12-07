@@ -26,22 +26,22 @@
   </text>
 
   <rect x="442" y="52" width="430" height="12" rx="6" fill="#1E293B" />
-  <rect x="442" y="52" width="156" height="12" rx="6" fill="#3178C6" />
-  <rect x="598" y="52" width="78" height="12" fill="#64748B" />
-  <rect x="676" y="52" width="78" height="12" fill="#F7DF1E" />
-  <rect x="754" y="52" width="39" height="12" fill="#F37626" />
-  <rect x="793" y="52" width="79" height="12" rx="6" fill="#64748B" />
+  <rect x="442" y="52" width="195" height="12" rx="6" fill="#3178C6" />
+  <rect x="637" y="52" width="78" height="12" fill="#F37626" />
+  <rect x="715" y="52" width="78" height="12" fill="#F7DF1E" />
+  <rect x="793" y="52" width="39" height="12" fill="#3776AB" />
+  <rect x="832" y="52" width="40" height="12" rx="6" fill="#64748B" />
 
   <circle cx="448" cy="88" r="5" fill="#3178C6" />
-  <text x="460" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">TypeScript (36%)</text>
-  <circle cx="556" cy="88" r="5" fill="#64748B" />
-  <text x="568" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Other (18%)</text>
+  <text x="460" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">TypeScript (45%)</text>
+  <circle cx="556" cy="88" r="5" fill="#F37626" />
+  <text x="568" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Jupyter (18%)</text>
   <circle cx="664" cy="88" r="5" fill="#F7DF1E" />
   <text x="676" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">JavaScript (18%)</text>
-  <circle cx="772" cy="88" r="5" fill="#F37626" />
-  <text x="784" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Jupyter (9%)</text>
+  <circle cx="772" cy="88" r="5" fill="#3776AB" />
+  <text x="784" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Python (9%)</text>
   <circle cx="880" cy="88" r="5" fill="#64748B" />
-  <text x="892" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Other (18%)</text>
+  <text x="892" y="92" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="11">Other (9%)</text>
 
   <text x="442" y="116" fill="#64748B" font-family="Consolas, monospace" font-size="11">
     Primary Focus: Fact-Grounded LLMs • RAG • FastAPI • WebSockets • Genkit
